@@ -1,3 +1,5 @@
+**English** | [فارسی](README.fa.md)
+
 # Laptop Price Intelligence
 
 End-to-end machine learning project on 11,768 laptop records: exploratory analysis, price prediction (regression), price category prediction (classification) and market segmentation (clustering).
